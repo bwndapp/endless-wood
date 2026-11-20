@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Splat Lab</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d10; overflow: hidden; font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; color: #dfe6ea; }
+  canvas { display: block; }
+  #hud { position: fixed; left: 12px; top: 10px; white-space: pre; text-shadow: 0 1px 2px #000; pointer-events: none; }
+  #scenes { position: fixed; right: 12px; top: 10px; display: flex; flex-direction: column; gap: 4px; }
+  #scenes button { background: rgba(20, 24, 30, 0.72); color: #dfe6ea; border: 1px solid #2c343d; border-radius: 6px; padding: 5px 10px; font: inherit; text-align: left; cursor: pointer; }
+  #scenes button.on { border-color: #8fb8ff; color: #fff; }
+  #scenes .tag { opacity: 0.55; font-size: 11px; }
+  #help { position: fixed; left: 0; right: 0; bottom: 10px; text-align: center; opacity: 0.65; pointer-events: none; }
+  #drop { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(10, 14, 20, 0.7); font-size: 20px; }
+  #load { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 16px; display: none; }
+</style>
+<script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+      "@sparkjsdev/spark": "https://sparkjs.dev/releases/spark/2.4.0/spark.module.js"
+    }
+  }
+</script>
+</head>
+<body>
+<div id="hud"></div>
+<div id="scenes"></div>
+<div id="load">loading…</div>
+<div id="drop">drop a .spz / .ply / .splat / .ksplat / .sog file</div>
+<div id="help">click to look · WASD move · Space / C up · down · Shift fast · scroll zoom · 1–9, 0 scenes · L level of detail · F flip · H hide · drop your own splat file</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

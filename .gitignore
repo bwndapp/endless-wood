@@ -1,0 +1,10 @@
+# The library fork is its own git repo (pushed separately)
+shapeshift-labs-ink-studio/
+
+# Raw splat sources: too big for GitHub; the compressed .spz versions are committed
+*.ply
+!endless_wood/digital/dbg.ply
+
+# Logs / scratch
+*.log
+node_modules/

@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>The Endless Wood</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0d1418; overflow: hidden; font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; color: #e8e2d0; }
+  canvas { display: block; width: 100vw; height: 100vh; image-rendering: pixelated; touch-action: none; }
+  #hud { position: fixed; left: 12px; top: 10px; text-shadow: 0 1px 0 #000; pointer-events: none; white-space: pre; }
+  #help { position: fixed; left: 12px; bottom: 10px; opacity: 0.8; text-shadow: 0 1px 0 #000; pointer-events: none; white-space: pre; }
+  #start { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; background: rgba(13,20,24,0.55); cursor: pointer; }
+  #start b { font-size: 22px; letter-spacing: 2px; }
+  .stick { position: fixed; bottom: 24px; width: 120px; height: 120px; border-radius: 60px; background: rgba(232,226,208,0.08); border: 1px solid rgba(232,226,208,0.25); display: none; touch-action: none; }
+  #stickL { left: 24px; } #stickR { right: 24px; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }</script>
+<script src="terrain.js"></script>
+</head>
+<body>
+<div id="hud"></div>
+<div id="help">WASD walk &middot; mouse look &middot; scroll zoom (right-click aim, middle reset) &middot; Space jump (hold for higher) &middot; Ctrl/C crouch &middot; walk into a vine to climb (W/S, Space to leap off) &middot; Shift run &middot; F fly &middot; X crosshair &middot; O outlines &middot; [ ] pixel size &middot; R new wood</div>
+<div id="start"><b>THE ENDLESS WOOD</b><span>click to walk</span></div>
+<div class="stick" id="stickL"></div><div class="stick" id="stickR"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Splat Archipelago</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #120e26; overflow: hidden; font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; color: #fff2d8; }
+  canvas { display: block; width: 100vw; height: 100vh; image-rendering: pixelated; touch-action: none; }
+  #hud { position: fixed; left: 12px; top: 10px; text-shadow: 0 1px 0 #000; pointer-events: none; white-space: pre; }
+  #help { position: fixed; left: 12px; bottom: 10px; opacity: 0.8; text-shadow: 0 1px 0 #000; pointer-events: none; white-space: pre; }
+  #start { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; background: rgba(18,14,38,0.55); cursor: pointer; }
+  #start b { font-size: 22px; letter-spacing: 2px; }
+  .stick { position: fixed; bottom: 24px; width: 120px; height: 120px; border-radius: 60px; background: rgba(255,242,216,0.08); border: 1px solid rgba(255,242,216,0.25); display: none; touch-action: none; }
+  #stickL { left: 24px; } #stickR { right: 24px; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }</script>
+</head>
+<body>
+<div id="hud"></div>
+<div id="help">WASD move &middot; mouse look &middot; Space up &middot; C down &middot; Shift fast &middot; [ ] pixel size &middot; - = dab size &middot; R new world</div>
+<div id="start"><b>SPLAT ARCHIPELAGO</b><span>click to fly</span></div>
+<div class="stick" id="stickL"></div><div class="stick" id="stickR"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
