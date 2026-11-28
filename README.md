@@ -44,4 +44,4 @@ Built on [ink-studio](https://github.com/siliconjungle/shapeshift-labs-ink-studi
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Third-party notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
