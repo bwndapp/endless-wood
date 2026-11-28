@@ -8,3 +8,7 @@ shapeshift-labs-ink-studio/
 # Logs / scratch
 *.log
 node_modules/
+
+# The multiplayer server's saved world
+*.db
+__pycache__/

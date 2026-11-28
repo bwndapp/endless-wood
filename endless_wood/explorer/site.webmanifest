@@ -1,0 +1,13 @@
+{
+  "name": "The Endless Wood",
+  "short_name": "Endless Wood",
+  "description": "Walk an endless pixel-ink forest of floating islands and overgrown cities.",
+  "start_url": "/forest/index.html",
+  "display": "fullscreen",
+  "background_color": "#0d1418",
+  "theme_color": "#0d1418",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
